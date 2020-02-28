@@ -36,3 +36,8 @@ Adbeat Competitive Intelligence For Display Advertisers
 Display & Programmatic Advertising
 Advantages
 Product features
+
+
+Sourcing data from API 
+[LinkedIn API](https://aeroleads.com/blog/linkedin-api-guide/)
+[Crunch Base API Docs](https://data.crunchbase.com/docs/getting-started)
