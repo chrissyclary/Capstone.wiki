@@ -1,4 +1,6 @@
-* Passage pulled from Notion Site, course work for DGMD E-01
+[The project that initially inspired ](https://github.com/chrissyclary/chrissyclary.github.io/blob/master/slide1.html)
+
+Below Passage pulled from Notion Site, course work for DGMD E-01
 [NOTION Site for DGMD-E-01](https://www.notion.so/dcghelps/Chrissy-Clary-DGMD-E-01-a081c788153448f097654b712b68828c)
 
 - WHY?
@@ -7,7 +9,7 @@ Because communicators are frustrated and overwhelmed by the complexities that co
 
 - WHAT?
 
-The solution to sorting out digital communication woes, is not another tool or technology. It is a Digital Strategist. 
+The solution to sorting out digital communication woes is not another tool or technology. It is a Digital Strategist. 
 
 [Chrissy Clary - DGMD E-01](https://www.notion.so/Chrissy-Clary-DGMD-E-01-a081c788153448f097654b712b68828c)
 
