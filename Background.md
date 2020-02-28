@@ -1,4 +1,5 @@
 * Passage pulled from Notion Site, course work for DGMD E-01
+[NOTION Site for DGMD-E-01](https://www.notion.so/dcghelps/Chrissy-Clary-DGMD-E-01-a081c788153448f097654b712b68828c)
 
 - WHY?
 
@@ -64,5 +65,3 @@ Read:
 * Seek funds to grow and promote the Digital Communications Group and the services, information provided. 
 
 * Use affiliate links when available in the database of tools. Profits from affiliate arrangements will be devoted to funding the community growth and lead generation marketing. 
-
-[NOTION Site for DGMD-E-01](https://www.notion.so/dcghelps/Chrissy-Clary-DGMD-E-01-a081c788153448f097654b712b68828c)
