@@ -1,3 +1,4 @@
+* Passage pulled from Notion Site, course work for DGMD E-01
 
 - WHY?
 
@@ -64,3 +65,4 @@ Read:
 
 * Use affiliate links when available in the database of tools. Profits from affiliate arrangements will be devoted to funding the community growth and lead generation marketing. 
 
+[NOTION Site for DGMD-E-01](https://www.notion.so/dcghelps/Chrissy-Clary-DGMD-E-01-a081c788153448f097654b712b68828c)
