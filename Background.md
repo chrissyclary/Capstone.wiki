@@ -1,4 +1,6 @@
-[The project that initially inspired ](https://github.com/chrissyclary/chrissyclary.github.io/blob/master/slide1.html)
+**[The project that initially inspired ]**(https://github.com/chrissyclary/chrissyclary.github.io/blob/master/slide1.html)
+
+-------------------------
 
 Below Passage pulled from Notion Site, course work for DGMD E-01
 [NOTION Site for DGMD-E-01](https://www.notion.so/dcghelps/Chrissy-Clary-DGMD-E-01-a081c788153448f097654b712b68828c)
