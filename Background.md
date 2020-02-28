@@ -1,4 +1,4 @@
-**[The project that initially inspired ]**(https://github.com/chrissyclary/chrissyclary.github.io/blob/master/slide1.html)
+[**The project that initially inspired** ](https://github.com/chrissyclary/chrissyclary.github.io/blob/master/slide1.html)
 
 -------------------------
 
