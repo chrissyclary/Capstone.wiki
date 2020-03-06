@@ -9,8 +9,10 @@ Where does Crunch Base Data come from? https://about.crunchbase.com/partners/
 List of all products https://drive.google.com/drive/u/1/folders/1W3whNu6mgxiVgZsp5FNv7bx4iCoyJ7y6
 - Pink not on the scraped list 
 - Yellow bad title tag 
+-7041 - items on the list 
 
 List of scraped title tags https://drive.google.com/file/d/1bdDkeHvMgaBGfAAM3Cha86A4OGRkbd-m/view
+
 
 Content sent/title tags cleaned up and sent to article forge - https://docs.google.com/spreadsheets/d/1oonRPFKrnJXYTeCc6GG_rV5tta1qrQYlnaSWaVFvVYo/edit#gid=515847733
 -- 71 articles sent to be written 
