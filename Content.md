@@ -1,3 +1,11 @@
+
+
+-----
+
+Where does Crunch Base Data come from? https://about.crunchbase.com/partners/
+
+---------
+
 List of all products https://drive.google.com/drive/u/1/folders/1W3whNu6mgxiVgZsp5FNv7bx4iCoyJ7y6
 - Pink not on the scraped list 
 - Yellow bad title tag 
