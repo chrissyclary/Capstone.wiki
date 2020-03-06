@@ -1,18 +1,30 @@
 
 
------
-
-Where does Crunch Base Data come from? https://about.crunchbase.com/partners/
-
 ---------
+
+API sample code - need to access the write the code in **function.php file** on the wordpress site. 
+
+e.g.
+$.ajax({
+url: 'APIURL',
+type: 'POST',
+dataType: "json",
+data: {
+name: name,
+email: email,
+password: pass
+}
+}).done(function(data){
+alert(JSON.stringify(data));
+});
+
+--------
 
 List of all products https://drive.google.com/drive/u/1/folders/1W3whNu6mgxiVgZsp5FNv7bx4iCoyJ7y6
 - Pink not on the scraped list 
 - Yellow bad title tag 
--7041 - items on the list 
 
 List of scraped title tags https://drive.google.com/file/d/1bdDkeHvMgaBGfAAM3Cha86A4OGRkbd-m/view
-
 
 Content sent/title tags cleaned up and sent to article forge - https://docs.google.com/spreadsheets/d/1oonRPFKrnJXYTeCc6GG_rV5tta1qrQYlnaSWaVFvVYo/edit#gid=515847733
 -- 71 articles sent to be written 
