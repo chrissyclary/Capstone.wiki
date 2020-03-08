@@ -1,3 +1,8 @@
+Article on Chatbots from MB https://theappsolutions.com/blog/how-to/chatbots-for-ecommerce/
+
+--------
+
+
 Plugins 
 https://wordpress.org/plugins/chatbot/#description
 https://wordpress.org/plugins/conversation-watson/
