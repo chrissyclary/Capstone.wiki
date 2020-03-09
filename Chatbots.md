@@ -1,5 +1,16 @@
 Article on Chatbots from MB https://theappsolutions.com/blog/how-to/chatbots-for-ecommerce/
 
+Video on how to build a bot with 
+
+Part 1 
+Watson https://www.google.com/search?q=building+a+chat+with+IBM+watson&oq=building+a+ch&aqs=chrome.1.69i57j69i59j0l6.3120j1j1&sourceid=chrome&ie=UTF-8#kpvalbx=_4JllXoaOG-29ggf9vrCICw30
+
+Part 2
+https://www.youtube.com/watch?v=mBuqpJOJIDQ
+
+Part 3 
+https://www.youtube.com/watch?v=9K7ZFScfD5w
+
 --------
 
 
