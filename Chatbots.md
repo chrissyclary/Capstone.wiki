@@ -1,3 +1,7 @@
+Major Challenges Marketers Face https://blog.hubspot.com/blog/tabid/6307/bid/33820/5-major-challenges-marketers-face-and-how-to-solve-them.aspx
+
+---------
+
 Article on Chatbots from MB https://theappsolutions.com/blog/how-to/chatbots-for-ecommerce/
 
 Video on how to build a bot with 
