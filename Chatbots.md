@@ -1,3 +1,9 @@
+Slots https://www.youtube.com/watch?v=mrHgLCNraf8
+
+Advanced Dialog features https://medium.com/ibm-watson/using-advanced-dialog-features-in-watson-conversation-5c0cea89e9b3
+
+----
+
 Collect name how to https://www.christinecalo.com/?work=my-personal-virtual-assistant-cc-8
 
 Getting Chatty with IBM - https://medium.com/ibm-watson/getting-chatty-with-ibm-watson-1075c549ee9e
