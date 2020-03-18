@@ -1,5 +1,7 @@
 Collect name how to https://www.christinecalo.com/?work=my-personal-virtual-assistant-cc-8
 
+Getting Chatty with IBM - https://medium.com/ibm-watson/getting-chatty-with-ibm-watson-1075c549ee9e
+
 -----
 
 Major Challenges Marketers Face https://blog.hubspot.com/blog/tabid/6307/bid/33820/5-major-challenges-marketers-face-and-how-to-solve-them.aspx
