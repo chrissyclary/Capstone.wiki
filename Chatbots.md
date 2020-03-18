@@ -2,6 +2,8 @@ Slots https://www.youtube.com/watch?v=mrHgLCNraf8
 
 Advanced Dialog features https://medium.com/ibm-watson/using-advanced-dialog-features-in-watson-conversation-5c0cea89e9b3
 
+Search Skill https://www.youtube.com/watch?v=ZcgGf8J2Cfw
+
 ----
 
 Collect name how to https://www.christinecalo.com/?work=my-personal-virtual-assistant-cc-8
