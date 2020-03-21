@@ -1,3 +1,5 @@
+Query - https://cloud.ibm.com/docs/discovery?topic=discovery-query-concepts
+
 Slots https://www.youtube.com/watch?v=mrHgLCNraf8
 
 Advanced Dialog features https://medium.com/ibm-watson/using-advanced-dialog-features-in-watson-conversation-5c0cea89e9b3
