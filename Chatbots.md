@@ -1,3 +1,26 @@
+Added list of sites to Discovery database - 
+https://michellegarrett.com/2020/
+https://michellegarrett.com/2019/
+https://martechtoday.com/
+https://alistapart.com/
+https://www.nngroup.com/articles/
+https://seths.blog/top-100/
+https://chrissyclary.com/
+https://cyber.harvard.edu/
+https://www.ideo.com/blog
+https://www.ted.com/topics/communication
+https://www.ted.com/topics/marketing
+https://www.adweek.com/
+https://www.poynter.org/
+https://www.ama.org/
+https://www.smashingmagazine.com/
+https://www.techtimes.com/
+https://www.reuters.com/
+https://adage.com/
+https://www.searchenginejournal.com/
+
+----- 
+
 Query - https://cloud.ibm.com/docs/discovery?topic=discovery-query-concepts
 
 Slots https://www.youtube.com/watch?v=mrHgLCNraf8
